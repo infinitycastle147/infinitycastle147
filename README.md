@@ -1,63 +1,146 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Case file: infinitycastle147. Investigating problems and building evidence-backed software." src="assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Case file No. 147, infinitycastle147. Investigating problems. Building evidence-backed software." src="assets/hero-dark.svg" width="100%">
 </picture>
 
 </div>
 
-## Hi, I'm Ashish
-
-I build software the way an investigator works a case: find out what is actually wrong, state what I expect to see, run the smallest test that could prove me wrong, and keep the evidence next to the code. Most of my recent work is AI-powered products where "it seems to work" is not good enough.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/method-light.svg">
-  <img alt="Method: observe, hypothesise, test, measure, ship, then iterate." src="assets/method-dark.svg" width="100%">
+  <img alt="Method: observe, hypothesise, test, measure, ship, then iterate until the data agrees." src="assets/method-dark.svg" width="100%">
 </picture>
 
-## Featured case files
+<div align="center">
 
-Each project below starts with a question, not a feature list.
+<a href="https://github.com/infinitycastle147/code-buddy">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/case-code-buddy-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/case-code-buddy-light.svg">
+  <img alt="Case 001, code-buddy: how do you understand a codebase you did not write? Diagram: code, then dependency map, then an answer. Live demo." src="assets/case-code-buddy-dark.svg" width="100%">
+</picture>
+</a>
 
-| Case | The question | Method | Evidence |
-|---|---|---|---|
-| **[code-buddy](https://github.com/infinitycastle147/code-buddy)** | How do you understand a codebase you did not write? | Conversational AI over the code, automated insights and visual exploration. Next.js and Python. | [Live demo](https://code-buddy-phi.vercel.app) · [Source](https://github.com/infinitycastle147/code-buddy) |
-| **[reel-zero](https://github.com/infinitycastle147/reel-zero)** | Can one text prompt become a finished 60-second vertical video? | Spec-driven build: product requirements, architecture and feature docs first. Remotion rendering, Supabase, Stripe. | [Live demo](https://reel-zero.vercel.app) · [Specs](https://github.com/infinitycastle147/reel-zero/tree/main/docs) |
-| **[videosearch](https://github.com/infinitycastle147/videosearch)** | Can you find a moment in your videos by describing it in plain English? | Sample a frame every 5 seconds, embed with CLIP ViT-B/32 through ONNX Runtime, rank by cosine similarity. Runs locally. | [Source and tests](https://github.com/infinitycastle147/videosearch) |
+[Live demo](https://code-buddy-phi.vercel.app) · [Source](https://github.com/infinitycastle147/code-buddy)
 
-## More investigations
+</div>
 
-| Case | The question | Method |
-|---|---|---|
-| [key-sense](https://github.com/infinitycastle147/key-sense) | Why am I slow at typing, and did the practice actually fix it? | Capture every keystroke, diagnose with a deterministic statistics engine (bigram latency, error types, finger attribution), then measure whether the prescribed drills worked. |
-| [form-lab](https://github.com/infinitycastle147/form-lab) | Which OCR approach extracts scanned forms best? | Four independent extraction routes against one fixed template and one output schema, so they are directly comparable. |
-| [chess-evaluator](https://github.com/infinitycastle147/chess-evaluator) | Why did I play that bad move, not just that the evaluation dropped? | Stockfish analysis of every position, then an explanation layer on top of the engine's numbers. |
-| [voice-agent](https://github.com/infinitycastle147/voice-agent) | Can a support voice agent be interrupted naturally and still be trustworthy? | Realtime speech pipeline with guarded lookups, live notes, latency experiments and cost estimates. Pipecat and Gemini. |
-| [margin-pdf-voice-agent](https://github.com/infinitycastle147/margin-pdf-voice-agent) | Can you talk to a PDF and get answers grounded in its pages? | PDF extraction into numbered pages, page-search tools for the voice agent, and a background graph of evidence-backed relationships. |
-| [paper-generator](https://github.com/infinitycastle147/paper-generator) | Can practice tests be fresh every day from your own material? | A daily generated question paper and answer key as PDFs. |
+<div align="center">
 
-## Instruments
+<a href="https://github.com/infinitycastle147/reel-zero">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/case-reel-zero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/case-reel-zero-light.svg">
+  <img alt="Case 002, reel-zero: can one text prompt become a finished 60-second vertical video? Diagram: prompt, script, visuals, voice and render pipeline, then a reel. Live demo." src="assets/case-reel-zero-dark.svg" width="100%">
+</picture>
+</a>
 
-| | |
-|---|---|
-| **Languages** | TypeScript, Python, Java, JavaScript, Shell, LaTeX |
-| **Web** | Next.js, React, Vite, Tailwind CSS, shadcn/ui |
-| **Backend** | Node.js, Spring Boot, Flask, FastAPI |
-| **Data** | PostgreSQL, Supabase, MongoDB, Neo4j |
-| **AI** | Gemini, CLIP and ONNX Runtime, LangGraph, Pipecat for realtime voice |
-| **Delivery** | Docker, GitHub Actions, Vercel |
+[Live demo](https://reel-zero.vercel.app) · [Specs and architecture](https://github.com/infinitycastle147/reel-zero/tree/main/docs)
 
-## Lab notes
+</div>
 
-- [fieldnotes-learning-workflow](https://github.com/infinitycastle147/fieldnotes-learning-workflow): the six-stage routine and prompt library I use to learn new things.
-- [infinity-castle](https://github.com/infinitycastle147/infinity-castle): my private Markdown knowledge base, with wikilinks and a knowledge graph.
-- [ghswitch-script](https://github.com/infinitycastle147/ghswitch-script): a small CLI for switching between GitHub accounts.
+<div align="center">
 
-## Résumé
+<a href="https://github.com/infinitycastle147/videosearch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/case-videosearch-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/case-videosearch-light.svg">
+  <img alt="Case 003, videosearch: can you find a moment in your videos by describing it in plain English? Diagram: video frames sampled every 5 seconds, a text query turned into a vector, ranked moments." src="assets/case-videosearch-dark.svg" width="100%">
+</picture>
+</a>
 
-[Read it online](https://infinitycastle147.github.io/resume/). It is built from LaTeX and published automatically.
+[Source and tests](https://github.com/infinitycastle147/videosearch) · [How it works](https://github.com/infinitycastle147/videosearch#readme)
 
-<sub>Older coursework and prototypes are archived or kept private on purpose. This page lists what I would stand behind.</sub>
+</div>
+
+<div align="center">
+
+<a href="https://github.com/infinitycastle147/key-sense">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mini-key-sense-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mini-key-sense-light.svg">
+  <img alt="Case 004, key-sense: why am I slow at typing, and did the practice actually fix it? Keyboard heat map with diagnose, prescribe, re-measure." src="assets/mini-key-sense-dark.svg" width="49%">
+</picture>
+</a>
+<a href="https://github.com/infinitycastle147/form-lab">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mini-form-lab-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mini-form-lab-light.svg">
+  <img alt="Case 005, form-lab: which OCR approach extracts scanned forms best? Four extraction routes into one schema." src="assets/mini-form-lab-dark.svg" width="49%">
+</picture>
+</a>
+<a href="https://github.com/infinitycastle147/chess-evaluator">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mini-chess-evaluator-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mini-chess-evaluator-light.svg">
+  <img alt="Case 006, chess-evaluator: why did I play that move, not just that the evaluation dropped? Evaluation line with a blunder marked." src="assets/mini-chess-evaluator-dark.svg" width="49%">
+</picture>
+</a>
+<a href="https://github.com/infinitycastle147/voice-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mini-voice-agent-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mini-voice-agent-light.svg">
+  <img alt="Case 007, voice-agent: can a support voice agent be interrupted naturally and still be trustworthy? Waveform with a user interruption." src="assets/mini-voice-agent-dark.svg" width="49%">
+</picture>
+</a>
+<a href="https://github.com/infinitycastle147/margin-pdf-voice-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mini-margin-pdf-voice-agent-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mini-margin-pdf-voice-agent-light.svg">
+  <img alt="Case 008, margin-pdf-voice-agent: can you talk to a PDF and get answers grounded in its pages? Pages, search, evidence graph." src="assets/mini-margin-pdf-voice-agent-dark.svg" width="49%">
+</picture>
+</a>
+<a href="https://github.com/infinitycastle147/paper-generator">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mini-paper-generator-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mini-paper-generator-light.svg">
+  <img alt="Case 009, paper-generator: can practice tests be fresh every day from your own material? Question sheet and answer key, generated daily." src="assets/mini-paper-generator-dark.svg" width="49%">
+</picture>
+</a>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/instruments-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/instruments-light.svg">
+  <img alt="Instruments: languages TypeScript, Python, Java, JavaScript, Shell, LaTeX. Web: Next.js, React, Vite, Tailwind CSS, shadcn/ui. Backend: Node.js, Spring Boot, Flask, FastAPI. Data: PostgreSQL, Supabase, MongoDB, Neo4j. AI: Gemini, CLIP with ONNX Runtime, LangGraph, Pipecat. Delivery: Docker, GitHub Actions, Vercel." src="assets/instruments-dark.svg" width="100%">
+</picture>
+
+<div align="center">
+
+[Résumé](https://infinitycastle147.github.io/resume/) · [fieldnotes-learning-workflow](https://github.com/infinitycastle147/fieldnotes-learning-workflow) · [infinity-castle](https://github.com/infinitycastle147/infinity-castle) · [ghswitch-script](https://github.com/infinitycastle147/ghswitch-script)
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img alt="End of file. Next investigation." src="assets/footer-dark.svg" width="100%">
+</picture>
+
+<details>
+<summary>Plain-text version</summary>
+
+I build software the way an investigator works a case: find out what is actually wrong, state what I expect to see, run the smallest test that could prove me wrong, and keep the evidence next to the code.
+
+**Featured case files**
+
+- [code-buddy](https://github.com/infinitycastle147/code-buddy): How do you understand a codebase you did not write? Conversational AI over the code, automated insights and visual exploration. Next.js and Python. [Live demo](https://code-buddy-phi.vercel.app).
+- [reel-zero](https://github.com/infinitycastle147/reel-zero): Can one text prompt become a finished 60-second vertical video? Spec-driven build with Remotion rendering, Supabase and Stripe. [Live demo](https://reel-zero.vercel.app).
+- [videosearch](https://github.com/infinitycastle147/videosearch): Can you find a moment in your videos by describing it in plain English? Frames sampled every 5 seconds, embedded with CLIP ViT-B/32 through ONNX Runtime, ranked by cosine similarity. Runs locally.
+
+**More investigations**
+
+- [key-sense](https://github.com/infinitycastle147/key-sense): Why am I slow at typing, and did the practice actually fix it?
+- [form-lab](https://github.com/infinitycastle147/form-lab): Which OCR approach extracts scanned forms best?
+- [chess-evaluator](https://github.com/infinitycastle147/chess-evaluator): Why did I play that move, not just that the evaluation dropped?
+- [voice-agent](https://github.com/infinitycastle147/voice-agent): Can a support voice agent be interrupted naturally and still be trustworthy?
+- [margin-pdf-voice-agent](https://github.com/infinitycastle147/margin-pdf-voice-agent): Can you talk to a PDF and get answers grounded in its pages?
+- [paper-generator](https://github.com/infinitycastle147/paper-generator): Can practice tests be fresh every day from your own material?
+
+**Instruments:** TypeScript, Python, Java, JavaScript, Shell, LaTeX · Next.js, React, Vite, Tailwind CSS, shadcn/ui · Node.js, Spring Boot, Flask, FastAPI · PostgreSQL, Supabase, MongoDB, Neo4j · Gemini, CLIP and ONNX Runtime, LangGraph, Pipecat · Docker, GitHub Actions, Vercel.
+
+</details>

@@ -4,7 +4,7 @@
 Layout rules:
   * One horizontal layout for every screen size. Phone variants are disabled (PHONE_VARIANTS=1 turns them
     on) because GitHub's theme switcher ignored their width condition and served them on desktop.
-  * Mini cards use their natural 440px width: two per row on desktop, one per row when narrow.
+  * Mini cards are 49% wide each, so they always sit two per row (GitHub's column is too narrow for two 440px images).
   * Dark/light variants follow the GitHub theme through prefers-color-scheme sources.
 """
 import os
@@ -81,7 +81,7 @@ def main():
     for name, alt, (t1, u1), (t2, u2) in CASES:
         out += ('<div align="center">\n\n' + link(G + name, pic('case-' + name, alt, True))
                 + f'\n\n[{t1}]({u1}) · [{t2}]({u2})\n\n</div>\n\n')
-    out += '<div align="center">\n\n' + '\n'.join(link(G + n, pic('mini-' + n, alt, False, '440')) for n, alt in MINIS) + '\n\n</div>\n\n'
+    out += '<div align="center">\n\n' + '\n'.join(link(G + n, pic('mini-' + n, alt, False, '49%')) for n, alt in MINIS) + '\n\n</div>\n\n'
     out += pic('instruments', 'Instruments. Languages: TypeScript, Python, Java, JavaScript, Shell, LaTeX. Web: Next.js, React, Vite, Tailwind CSS, shadcn/ui. Backend: Node.js, Spring Boot, Flask, FastAPI. Data: PostgreSQL, Supabase, MongoDB, Neo4j. AI: Gemini, CLIP with ONNX Runtime, LangGraph, Pipecat. Delivery: Docker, GitHub Actions, Vercel.', True) + '\n\n'
     out += ('<div align="center">\n\n[Résumé](https://infinitycastle147.github.io/resume/) · '
             f'[fieldnotes-learning-workflow]({G}fieldnotes-learning-workflow) · [infinity-castle]({G}infinity-castle) · '

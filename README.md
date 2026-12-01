@@ -62,42 +62,42 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mini-key-sense-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mini-key-sense-light.svg">
-  <img alt="Case 004, key-sense: why am I slow at typing, and did the practice actually fix it? Keyboard heat map with diagnose, prescribe, re-measure." src="assets/mini-key-sense-dark.svg" width="440">
+  <img alt="Case 004, key-sense: why am I slow at typing, and did the practice actually fix it? Keyboard heat map with diagnose, prescribe, re-measure." src="assets/mini-key-sense-dark.svg" width="49%">
 </picture>
 </a>
 <a href="https://github.com/infinitycastle147/form-lab">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mini-form-lab-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mini-form-lab-light.svg">
-  <img alt="Case 005, form-lab: which OCR approach extracts scanned forms best? Four extraction routes into one schema." src="assets/mini-form-lab-dark.svg" width="440">
+  <img alt="Case 005, form-lab: which OCR approach extracts scanned forms best? Four extraction routes into one schema." src="assets/mini-form-lab-dark.svg" width="49%">
 </picture>
 </a>
 <a href="https://github.com/infinitycastle147/chess-evaluator">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mini-chess-evaluator-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mini-chess-evaluator-light.svg">
-  <img alt="Case 006, chess-evaluator: why did I play that move, not just that the evaluation dropped? Evaluation line with the blunder marked." src="assets/mini-chess-evaluator-dark.svg" width="440">
+  <img alt="Case 006, chess-evaluator: why did I play that move, not just that the evaluation dropped? Evaluation line with the blunder marked." src="assets/mini-chess-evaluator-dark.svg" width="49%">
 </picture>
 </a>
 <a href="https://github.com/infinitycastle147/voice-agent">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mini-voice-agent-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mini-voice-agent-light.svg">
-  <img alt="Case 007, voice-agent: can a support voice agent be interrupted naturally and still be trustworthy? Waveform with a user interruption." src="assets/mini-voice-agent-dark.svg" width="440">
+  <img alt="Case 007, voice-agent: can a support voice agent be interrupted naturally and still be trustworthy? Waveform with a user interruption." src="assets/mini-voice-agent-dark.svg" width="49%">
 </picture>
 </a>
 <a href="https://github.com/infinitycastle147/margin-pdf-voice-agent">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mini-margin-pdf-voice-agent-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mini-margin-pdf-voice-agent-light.svg">
-  <img alt="Case 008, margin-pdf-voice-agent: can you talk to a PDF and get answers grounded in its pages? Pages, search, evidence graph." src="assets/mini-margin-pdf-voice-agent-dark.svg" width="440">
+  <img alt="Case 008, margin-pdf-voice-agent: can you talk to a PDF and get answers grounded in its pages? Pages, search, evidence graph." src="assets/mini-margin-pdf-voice-agent-dark.svg" width="49%">
 </picture>
 </a>
 <a href="https://github.com/infinitycastle147/paper-generator">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mini-paper-generator-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mini-paper-generator-light.svg">
-  <img alt="Case 009, paper-generator: can practice tests be fresh every day from your own material? Question sheet and answer key, generated daily." src="assets/mini-paper-generator-dark.svg" width="440">
+  <img alt="Case 009, paper-generator: can practice tests be fresh every day from your own material? Question sheet and answer key, generated daily." src="assets/mini-paper-generator-dark.svg" width="49%">
 </picture>
 </a>
 

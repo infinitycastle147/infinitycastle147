@@ -1,8 +1,6 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/hero-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
   <img alt="Case file No. 147, infinitycastle147. Investigating problems. Building evidence-backed software." src="assets/hero-dark.svg" width="100%">
@@ -11,8 +9,6 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/method-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/method-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/method-light.svg">
   <img alt="Method: observe, hypothesise, test, measure, ship, then iterate until the data agrees." src="assets/method-dark.svg" width="100%">
@@ -22,8 +18,6 @@
 
 <a href="https://github.com/infinitycastle147/code-buddy">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/case-code-buddy-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/case-code-buddy-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/case-code-buddy-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/case-code-buddy-light.svg">
   <img alt="Case 001, code-buddy: how do you understand a codebase you did not write? Diagram: code, then a dependency map, then an answer. Live demo." src="assets/case-code-buddy-dark.svg" width="100%">
@@ -38,8 +32,6 @@
 
 <a href="https://github.com/infinitycastle147/reel-zero">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/case-reel-zero-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/case-reel-zero-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/case-reel-zero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/case-reel-zero-light.svg">
   <img alt="Case 002, reel-zero: can one text prompt become a finished 60-second vertical video? Diagram: prompt, script, visuals, voice and render pipeline, then a reel. Live demo." src="assets/case-reel-zero-dark.svg" width="100%">
@@ -54,8 +46,6 @@
 
 <a href="https://github.com/infinitycastle147/videosearch">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/case-videosearch-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/case-videosearch-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/case-videosearch-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/case-videosearch-light.svg">
   <img alt="Case 003, videosearch: can you find a moment in your videos by describing it in plain English? Diagram: frames sampled every 5 seconds, a text query turned into a vector, ranked moments." src="assets/case-videosearch-dark.svg" width="100%">
@@ -114,8 +104,6 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/instruments-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/instruments-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/instruments-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/instruments-light.svg">
   <img alt="Instruments. Languages: TypeScript, Python, Java, JavaScript, Shell, LaTeX. Web: Next.js, React, Vite, Tailwind CSS, shadcn/ui. Backend: Node.js, Spring Boot, Flask, FastAPI. Data: PostgreSQL, Supabase, MongoDB, Neo4j. AI: Gemini, CLIP with ONNX Runtime, LangGraph, Pipecat. Delivery: Docker, GitHub Actions, Vercel." src="assets/instruments-dark.svg" width="100%">
@@ -128,8 +116,6 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/footer-m-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/footer-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
   <img alt="End of file. Next investigation." src="assets/footer-dark.svg" width="100%">

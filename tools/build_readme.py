@@ -2,20 +2,21 @@
 """Writes README.md from the generated panels. Run after tools/build_visuals.py.
 
 Layout rules:
-  * Wide panels (hero, method, cases, instruments, footer) ship a phone variant, picked with a
-    max-width media query inside <picture>, so text stays readable on small screens.
+  * One horizontal layout for every screen size. Phone variants are disabled (PHONE_VARIANTS=1 turns them
+    on) because GitHub's theme switcher ignored their width condition and served them on desktop.
   * Mini cards use their natural 440px width: two per row on desktop, one per row when narrow.
   * Dark/light variants follow the GitHub theme through prefers-color-scheme sources.
 """
 import os
 
 G = 'https://github.com/infinitycastle147/'
+PHONE_VARIANTS = os.environ.get('PHONE_VARIANTS') == '1'  # off: see tools/build_visuals.py
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 
 
 def pic(name, alt, mobile=False, width='100%'):
     src = ''
-    if mobile:
+    if mobile and PHONE_VARIANTS:
         src += (f'  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/{name}-m-dark.svg">\n'
                 f'  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/{name}-m-light.svg">\n')
     src += (f'  <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg">\n'

@@ -10,6 +10,10 @@ from xml.sax.saxutils import escape
 from xml.dom import minidom
 
 OUT = os.path.join(os.path.dirname(__file__), '..', 'assets')
+# Phone (420px) layouts exist but are OFF by default. GitHub wraps README <picture> in its own theme
+# switcher, and a combined '(prefers-color-scheme: dark) and (max-width: 600px)' source made desktop
+# readers get the phone layout. Enable with PHONE_VARIANTS=1 only if you find another way to serve them.
+PHONE_VARIANTS = os.environ.get('PHONE_VARIANTS') == '1'
 FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 CW = 0.62  # monospace glyph width as a fraction of font size (conservative)
 
@@ -647,12 +651,13 @@ def main():
         os.remove(old)
     made = []
     for mode, c in PAL.items():
-        jobs = {'hero': hero(c), 'hero-m': hero_m(c), 'method': method(c), 'method-m': method_m(c),
-                'instruments': instruments(c), 'instruments-m': instruments_m(c),
-                'footer': footer(c), 'footer-m': footer_m(c)}
+        jobs = {'hero': hero(c), 'method': method(c), 'instruments': instruments(c), 'footer': footer(c)}
         for f in FEATURED:
             jobs[f'case-{f["name"]}'] = feature(f, c)
-            jobs[f'case-{f["name"]}-m'] = feature_m(f, c)
+        if PHONE_VARIANTS:
+            jobs.update({'hero-m': hero_m(c), 'method-m': method_m(c), 'instruments-m': instruments_m(c), 'footer-m': footer_m(c)})
+            for f in FEATURED:
+                jobs[f'case-{f["name"]}-m'] = feature_m(f, c)
         for m in MINI:
             jobs[f'mini-{m[1]}'] = mini(m, c)
         for name, doc in jobs.items():
